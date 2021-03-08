@@ -190,7 +190,7 @@ Posts an image of lost actions & essences needed per role and alliance.
 
 Posts an image of the reflector positions in the Queen's Guard fight.
 
-> !cbr fragments
+> !cbr knights
 
 ***
 
