@@ -72,6 +72,16 @@ The bot will DM the user an excel file with the roles and names of all registere
 
 > !cbr sheet XFY9AXEiHrVA1F8i
 
+***
+
+### rcount
+
+Counts the unique reactions to a specified message
+
+> !cbr rcount CHANNEL_NAME MESSAGE_ID
+
+> !cbr rcount dr-savage-schedule 819239038200315965
+
 ## Editing Commands
 
 ### preview 
@@ -145,6 +155,16 @@ Open event to other roles, however unlike allow this one will override the pervi
 > !cbr allowed EVENT_ID
 
 > !cbr allowed XFY9AXEiHrVA1F8i
+
+***
+
+### dur
+
+Changes Min/Max Duration of the event. Default is always 2~3. _[The process is done by asking the user in DM]_
+
+> !cbr dur EVENT_ID
+
+> !cbr dur XFY9AXEiHrVA1F8i
 
 ***
 
