@@ -172,11 +172,15 @@ Changes Min/Max Duration of the event. Default is always 2~3. _[The process is d
 
 Removes players from the event.
 
+Note: User IDs can be gotten when right clicking a user under "Copy ID" when you have developer mode enabled.
+
 > !cbr remove EVENT_ID @MENTIONS_OF_PLAYER
+
+> !cbr remove EVENT_ID ID_OF_PLAYER
 
 > !cbr remove XFY9AXEiHrVA1F8i @[Ragnarok] Abdo Temsah
 
-> !cbr remove XFY9AXEiHrVA1F8i @[Ragnarok] Abdo Temsah @NAME_OF_ANY_OTHER_PLAYER_CUZ_IM_AFRAID_PUTTING_SOMEONE_ELSE_WILL_GET_ME_CALLED_A_SIMP
+> !cbr remove XFY9AXEiHrVA1F8i 179631031337484288
 
 ***
 
